@@ -1,1 +1,1 @@
-{"color":"c0c0c0","label":"CI CO2eq (30d)","message":"0.3 gCO2e","schemaVersion":1}
+{"aspen_version":"1.5.0","co2eq_g":0.343,"color":"c0c0c0","energy_wh":0.891,"label":"CI CO2eq (30d)","message":"0.3 gCO2e","minutes":4.0,"period":"30d","schemaVersion":1,"source":"jobs","water_cooling_l":0.0,"water_electricity_l":0.003}
